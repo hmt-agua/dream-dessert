@@ -1,0 +1,3 @@
+全部为真实录音，取自 npm 包 game-sound-effects（README 声明全部 CC0，可商用、不需署名）。
+已在原页面核实 CC0：squish（EZduzziteh）；goo 等水声/黏液声（rubberduck，40 CC0 water/splash/slime、80 CC0 RPG SFX）。
+仅由 npm 包和 zuujis-cc0 镜像声明为 CC0、未逐页核实：crunch-sounds-cucumber（脆响）、202-more-sound-effects（塑料袋）、bubble-sound-effects、tinysized-sfx、cut-peel-a-pumpkin、various-sound-effects、20-rustles-dry-leaves（qubodup）、Kenney impactGlass。
